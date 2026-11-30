@@ -44,9 +44,73 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5B89\u534A_\u624B\u6307"
+      - "\u6C28\u6CE5\u96C5"
+      - "\u554F"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5B89\u534A_\u624B\u6307.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5B89\u534A_\u54ED"
+      - "\u6C28\u6CE5\u96C5"
+      - "\u54ED"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5B89\u534A_\u54ED.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u9D6C\u534A"
+      - "\u9D6C\u5F97"
+      - "\u6B63\u5E38"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u9D6C\u534A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5F6D\u534A_\u75FE"
+      - "\u9D6C\u5F97"
+      - "\u5C37\u5C2C"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5F6D\u534A_\u75FE.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/yuhui/Scenarios/yuhui.xls:Character
     type: 1
-    textLength: 166
+    textLength: 232
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 78af6eeeb71e57349bfc86df0cc2cd59, type: 3}
   - rows:
@@ -72,9 +136,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u8DEF"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.8
+      - 
+      - "\u8DEF.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5BA4"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.65
+      - 
+      - "\u5BA4.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/yuhui/Scenarios/yuhui.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 135
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 78af6eeeb71e57349bfc86df0cc2cd59, type: 3}
   - rows:
@@ -115,9 +209,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - 0
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - 0
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - 0
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/yuhui/Scenarios/yuhui.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 162
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 78af6eeeb71e57349bfc86df0cc2cd59, type: 3}
   - rows:
